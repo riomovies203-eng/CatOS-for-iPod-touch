@@ -1,13 +1,15 @@
 Package: com.cattech.catosclassic
-Name: CatOS Classic
 Version: 0.1
 Architecture: iphoneos-arm
-Description: CatOS Classic home screen web app.
 Maintainer: Cat Technologies
-Author: Cat Technologies
-Section: Applications
-Priority: optional
 Filename: debs/catosclassic_0.1_iphoneos-arm.deb
 Size: 1906
 MD5sum: 8315ecad37cea1eb4141501ae420b5cc
+SHA1: 0f7a2b3d164a3db6973cd120970e779ddcfbe523
 SHA256: d975fc4506ef10dc03674c8dde733d78709983ecbe6df83a5ef0c4564d63a489
+Section: Applications
+Priority: optional
+Description: CatOS Classic home screen web app.
+Author: Cat Technologies
+Name: CatOS Classic
+
